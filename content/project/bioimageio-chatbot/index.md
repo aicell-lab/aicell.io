@@ -26,7 +26,7 @@ links:
   - icon: book
     icon_pack: fas
     name: Nature Methods
-    url: https://www.nature.com/articles/s41592-024-01565-4
+    url: https://www.nature.com/articles/s41592-024-02370-y
   - icon: github
     icon_pack: fab
     name: Code
@@ -55,7 +55,7 @@ and vision capabilities, it solves bioimaging tasks with increasing autonomy and
 accuracy, and can be embedded into third-party websites or extended through
 [ImJoy](/project/imjoy/) and [Hypha](/project/hypha/).
 
-The work was **[published in *Nature Methods*](https://www.nature.com/articles/s41592-024-01565-4)**
+The work was **[published in *Nature Methods*](https://www.nature.com/articles/s41592-024-02370-y)**
 (2024, *Focus on advanced AI in biology*; [free access](https://rdcu.be/dQuw7))
 by Wanlu Lei, Caterina Fuster-Barceló, Gabriel Reder, Arrate Muñoz-Barrutia and
 Wei Ouyang — a collaboration between the AICell Lab (KTH), KTH's Department of
