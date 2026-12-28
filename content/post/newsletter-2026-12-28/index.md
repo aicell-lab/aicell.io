@@ -1,6 +1,6 @@
 ---
 title: "Lab Newsletter — December 28, 2026: None of the Above"
-summary: "Today in AI for life science: agents that read a model's weights but will not say \"none of these\"; correct answers reached without the deciding test; neighboring cells as a stand-in for missing healthy controls; and 46 molecular biology projects where working code is not enough."
+summary: "Today in AI for life science: agents that read a model's weights but almost never admit that nothing fits; correct answers reached without the deciding test; neighboring cells as a stand-in for missing healthy controls; and 46 molecular biology projects where working code is not enough."
 date: '2026-12-28T05:03:53Z'
 lastmod: '2026-12-28T05:03:53Z'
 draft: false
