@@ -2,22 +2,22 @@
 title: Postdoc in Cell and Molecular Biology Research
 
 # Summary for listings and search engines
-summary: A biology-first postdoc in the AICell Lab for a researcher who wants to pursue curiosity-driven cell & molecular biology in a team where AI and automation are everyday tools. Deadline 3 August 2026.
+summary: A biology-first postdoc in the AICell Lab for a researcher who wants to pursue curiosity-driven cell & molecular biology in a team where AI and automation are everyday tools. Applications closed 3 August 2026.
 
 projects: []
 
 date: '2026-07-02T00:00:00Z'
-lastmod: '2026-07-02T00:00:00Z'
+lastmod: '2026-12-28T00:00:00Z'
 draft: false
 featured: false
 
 authors:
   - Wei Ouyang
 
-# IMPORTANT: tag `open` makes it appear in the homepage "Open Positions" section.
+# Closed: tag `open` would make it appear in the homepage "Open Positions" section.
 tags:
   - biology
-  - open
+  - closed
 
 categories:
   - recruitment
@@ -25,13 +25,15 @@ categories:
 links:
   - icon: pen-to-square
     icon_pack: fas
-    name: Apply
+    name: Application Closed
     url: "https://kth.varbi.com/en/what:job/jobID:952601/"
   - icon: question
     icon_pack: fas
     name: Ask Me
     url: "mailto:wei.ouyang@scilifelab.se"
 ---
+
+> **This call is closed.** The application deadline was 3 August 2026.
 
 We are recruiting a **postdoctoral researcher in cell and molecular biology** — a biology-first
 scientist who wants to pursue curiosity-driven research in an interdisciplinary team where
@@ -44,7 +46,6 @@ is a strong foundation in cell, molecular or systems biology with hands-on exper
 experience; programming skills are a merit, not a requirement.
 
 - **Reference:** PA-2026-2553
-- **Application deadline:** 3 August 2026
+- **Application deadline:** 3 August 2026 (closed)
 - **Informal enquiries:** [wei.ouyang@scilifelab.se](mailto:wei.ouyang@scilifelab.se)
 
-Apply through KTH's recruitment system using the **Apply** button above.

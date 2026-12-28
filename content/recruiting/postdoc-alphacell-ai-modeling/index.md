@@ -2,24 +2,24 @@
 title: Postdoc in AI Modeling for Cell Biology (AlphaCell Program)
 
 # Summary for listings and search engines
-summary: A computational postdoc in the AICell Lab developing AI models that represent, predict and simulate the human cell — part of SciLifeLab's AlphaCell program. Deadline 3 August 2026.
+summary: A computational postdoc in the AICell Lab developing AI models that represent, predict and simulate the human cell — part of SciLifeLab's AlphaCell program. Applications closed 3 August 2026.
 
 projects:
   - human-cell-simulator
 
 date: '2026-07-02T00:00:00Z'
-lastmod: '2026-07-02T00:00:00Z'
+lastmod: '2026-12-28T00:00:00Z'
 draft: false
 featured: false
 
 authors:
   - Wei Ouyang
 
-# IMPORTANT: tag `open` makes it appear in the homepage "Open Positions" section.
+# Closed: tag `open` would make it appear in the homepage "Open Positions" section.
 tags:
   - AI
   - AlphaCell
-  - open
+  - closed
 
 categories:
   - recruitment
@@ -27,13 +27,15 @@ categories:
 links:
   - icon: pen-to-square
     icon_pack: fas
-    name: Apply
+    name: Application Closed
     url: "https://kth.varbi.com/en/what:job/jobID:952471/"
   - icon: question
     icon_pack: fas
     name: Ask Me
     url: "mailto:wei.ouyang@scilifelab.se"
 ---
+
+> **This call is closed.** The application deadline was 3 August 2026.
 
 We are recruiting a **postdoctoral researcher in AI modeling for cell biology**, based in the
 [AICell Lab](/about) at KTH and SciLifeLab and embedded in SciLifeLab's
@@ -52,9 +54,7 @@ design. If it sounds like your kind of challenge, the full details and eligibili
 are in the KTH advertisement.
 
 - **Reference:** PA-2026-2550
-- **Application deadline:** 3 August 2026
+- **Application deadline:** 3 August 2026 (closed)
 - **Informal enquiries:** [wei.ouyang@scilifelab.se](mailto:wei.ouyang@scilifelab.se)
 
-Apply through KTH's recruitment system using the **Apply** button above. This position is part of
-the wider [Alpha Cell postdoc call](https://www.scilifelab.se/alpha-cell/), which includes further
-openings across the program.
+This position was part of the wider [Alpha Cell](https://www.scilifelab.se/alpha-cell/) postdoc call.

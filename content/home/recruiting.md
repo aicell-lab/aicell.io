@@ -39,3 +39,5 @@ design:
   #   4 = Citation (publication only)
   view: 2
 ---
+
+Don't see an open call that fits? If AI agents, robotics and live cell biology sound like your thing, we would be glad to [hear from you](/#contact).
